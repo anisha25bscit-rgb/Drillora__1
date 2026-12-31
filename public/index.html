@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drillora — Modern Disaster Management Platform</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- ================= LANDING VIEW ================= -->
+  <div id="landing-view" class="landing-view">
+    <header class="navbar">
+      <div class="brand" onclick="showView('landing')">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M12 8v4l2.5 2.5"/>
+          </svg>
+        </div>
+        <span>Drillora</span>
+      </div>
+      <div class="nav-actions">
+        <button class="btn btn-secondary btn-sm" onclick="openAuth('login')">Log In</button>
+        <button class="btn btn-primary btn-sm" onclick="openAuth('register')">Get Started</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="animate-fade-up">
+        <div class="hero-pill pulse-badge">● Real-Time Emergency Preparedness</div>
+        <h1>Plan, Drill &amp; Respond <span>Faster</span> with Drillora</h1>
+        <p>
+          A unified disaster management command center for alerts, evacuation drills,
+          incident reporting, and emergency resource tracking—designed for communities,
+          responders, and leaders.
+        </p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" onclick="openAuth('register')">Create Free Account</button>
+          <button class="btn btn-secondary" onclick="openAuth('login')">Sign In to Dashboard</button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>24/7</strong><span>Alert Monitoring</span></div>
+          <div class="hero-stat"><strong>100%</strong><span>MongoDB Backed</span></div>
+          <div class="hero-stat"><strong>3×</strong><span>Faster Drill Coordination</span></div>
+        </div>
+      </div>
+
+      <div class="hero-illustration float-svg">
+        <svg viewBox="0 0 460 350" width="100%" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0f4c81"/>
+              <stop offset="100%" stop-color="#14b8a6"/>
+            </linearGradient>
+            <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#e6f1fa"/>
+              <stop offset="100%" stop-color="#d9f5f1"/>
+            </linearGradient>
+          </defs>
+          <rect x="14" y="18" width="432" height="314" rx="28" fill="url(#g2)"/>
+          <!-- City / Map Card -->
+          <rect x="38" y="48" width="240" height="175" rx="20" fill="#ffffff" stroke="#dce7f2" stroke-width="2"/>
+          <path d="M58 175 Q115 110 170 148 T260 95" fill="none" stroke="#14b8a6" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="115" cy="134" r="14" fill="rgba(20,184,166,0.2)"/>
+          <circle cx="115" cy="134" r="6" fill="#0d9488"/>
+          <circle cx="215" cy="122" r="16" fill="rgba(15,76,129,0.16)"/>
+          <circle cx="215" cy="122" r="7" fill="#0f4c81"/>
+          <rect x="58" y="68" width="96" height="12" rx="6" fill="#0f4c81"/>
+          <rect x="58" y="88" width="64" height="8" rx="4" fill="#9fb6cc"/>
+          <!-- Shield Emblem -->
+          <g transform="translate(298,46)">
+            <rect width="124" height="132" rx="22" fill="url(#g1)"/>
+            <path d="M62 28 L96 42 V72 C96 92 78 104 62 110 C46 104 28 92 28 72 V42 Z" fill="rgba(255,255,255,0.2)" stroke="#ffffff" stroke-width="3"/>
+            <path d="M49 69 L58 78 L77 58" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <!-- Readiness Metric Card -->
+          <rect x="38" y="242" width="384" height="68" rx="18" fill="#ffffff" stroke="#dce7f2" stroke-width="2"/>
+          <circle cx="76" cy="276" r="20" fill="#d9f5f1"/>
+          <path d="M76 264 V276 L84 281" fill="none" stroke="#0d9488" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="112" y="260" width="140" height="12" rx="6" fill="#0f4c81"/>
+          <rect x="112" y="280" width="210" height="10" rx="5" fill="#e6f1fa"/>
+          <rect x="112" y="280" width="168" height="10" rx="5" fill="#14b8a6"/>
+          <text x="342" y="282" font-family="Inter, sans-serif" font-size="18" font-weight="800" fill="#0d9488">88%</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon blue">🚨</div>
+        <h3>Live Disaster Alerts</h3>
+        <p>Broadcast, filter, and acknowledge flood, fire, cyclone, and seismic warnings in real time.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon teal">🧭</div>
+        <h3>Drill Scheduling</h3>
+        <p>Plan evacuation, first-aid, and fire safety drills with participant counts and completion tracking.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon blue">📋</div>
+        <h3>Incident Reporting</h3>
+        <p>Log hazards instantly with severity levels, locations, and responder dispatch status.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon teal">🧰</div>
+        <h3>Resource Inventory</h3>
+        <p>Track water crates, first-aid kits, generators, and shelter supplies with low-stock alerts.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= AUTH VIEW ================= -->
+  <div id="auth-view" class="auth-view hidden">
+    <div class="auth-shell animate-fade-up">
+      <div class="auth-banner">
+        <div>
+          <div class="brand" style="color:#fff;margin-bottom:28px;" onclick="showView('landing')">
+            <div class="brand-icon" style="background:rgba(255,255,255,0.2);">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <span>Drillora</span>
+          </div>
+          <h2>Stay Prepared.<br/>Protect Your Community.</h2>
+          <p>Access your personalized disaster command dashboard, live alerts, emergency drills, and relief inventory.</p>
+        </div>
+        <svg viewBox="0 0 260 150" width="100%" class="float-svg">
+          <rect x="10" y="16" width="240" height="118" rx="20" fill="rgba(255,255,255,0.12)"/>
+          <circle cx="62" cy="75" r="28" fill="rgba(20,184,166,0.35)"/>
+          <path d="M51 75 L59 83 L75 66" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+          <rect x="106" y="54" width="114" height="12" rx="6" fill="rgba(255,255,255,0.85)"/>
+          <rect x="106" y="76" width="84" height="10" rx="5" fill="rgba(255,255,255,0.5)"/>
+          <rect x="106" y="96" width="100" height="8" rx="4" fill="#14b8a6"/>
+        </svg>
+      </div>
+
+      <div class="auth-form-panel">
+        <div class="auth-tabs">
+          <button id="tab-login" class="auth-tab active" onclick="switchAuthTab('login')">Login</button>
+          <button id="tab-register" class="auth-tab" onclick="switchAuthTab('register')">Register</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="login-form">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="login-email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="login-password" placeholder="••••••••" required />
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;margin-top:8px;">Sign In</button>
+          <div class="demo-hint">
+            Seeded demo account: <strong>demo@drillora.app</strong> / <strong>drillora123</strong><br/>
+            <button type="button" class="btn btn-secondary btn-sm" style="margin-top:8px;" onclick="fillDemo()">Fill Demo Credentials</button>
+          </div>
+        </form>
+
+        <!-- Register Form -->
+        <form id="register-form" class="hidden">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="reg-name" placeholder="Alex Rivera" required />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="reg-email" placeholder="alex@example.com" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Password</label>
+              <input type="password" id="reg-password" placeholder="Min 6 chars" minlength="6" required />
+            </div>
+            <div class="form-group">
+              <label>Role</label>
+              <select id="reg-role">
+                <option value="citizen">Citizen</option>
+                <option value="responder">Responder</option>
+                <option value="admin">Coordinator</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>District / Location</label>
+            <input type="text" id="reg-location" placeholder="Central District" />
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;margin-top:8px;">Create Account</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= DASHBOARD VIEW ================= -->
+  <div id="dashboard-view" class="dashboard-view hidden">
+    <aside class="sidebar">
+      <div>
+        <div class="brand">
+          <div class="brand-icon" style="background:rgba(255,255,255,0.16);">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <span>Drillora</span>
+        </div>
+
+        <nav class="nav-menu">
+          <button class="nav-item active" data-section="overview" onclick="switchSection('overview')">📊 Overview</button>
+          <button class="nav-item" data-section="alerts" onclick="switchSection('alerts')">🚨 Alerts</button>
+          <button class="nav-item" data-section="drills" onclick="switchSection('drills')">🧭 Drills</button>
+          <button class="nav-item" data-section="incidents" onclick="switchSection('incidents')">📋 Incidents</button>
+          <button class="nav-item" data-section="resources" onclick="switchSection('resources')">🧰 Resources</button>
+        </nav>
+      </div>
+
+      <div class="user-card">
+        <div class="user-card-top">
+          <div class="avatar" id="user-avatar">U</div>
+          <div class="user-meta">
+            <strong id="user-name">User</strong>
+            <span id="user-role">citizen</span>
+          </div>
+        </div>
+        <button class="btn btn-secondary btn-sm" style="width:100%;" onclick="logout()">Sign Out</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="topbar">
+        <div>
+          <h1 id="section-title">Command Overview</h1>
+          <p id="section-subtitle">Real-time readiness, active alerts, and upcoming emergency drills</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn btn-secondary btn-sm" onclick="refreshDashboard()">↻ Refresh</button>
+          <button class="btn btn-teal btn-sm" onclick="openModal('alert')">+ New Alert</button>
+          <button class="btn btn-primary btn-sm" onclick="openModal('drill')">+ Schedule Drill</button>
+        </div>
+      </div>
+
+      <!-- OVERVIEW SECTION -->
+      <section id="section-overview" class="animate-fade-up">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div>
+              <div class="kpi-label">Active Alerts</div>
+              <div class="kpi-value" id="kpi-alerts">0</div>
+              <div class="kpi-sub" id="kpi-critical">0 critical</div>
+            </div>
+            <div class="kpi-icon" style="background:#fee2e2;color:#dc2626;">🚨</div>
+          </div>
+          <div class="kpi-card">
+            <div>
+              <div class="kpi-label">Upcoming Drills</div>
+              <div class="kpi-value" id="kpi-drills">0</div>
+              <div class="kpi-sub" id="kpi-completed-drills">0 completed</div>
+            </div>
+            <div class="kpi-icon" style="background:#e6f1fa;color:#0f4c81;">🧭</div>
+          </div>
+          <div class="kpi-card">
+            <div>
+              <div class="kpi-label">Open Incidents</div>
+              <div class="kpi-value" id="kpi-incidents">0</div>
+              <div class="kpi-sub">Needs attention</div>
+            </div>
+            <div class="kpi-icon" style="background:#fef3c7;color:#d97706;">📋</div>
+          </div>
+          <div class="kpi-card">
+            <div>
+              <div class="kpi-label">Total Supplies</div>
+              <div class="kpi-value" id="kpi-resources">0</div>
+              <div class="kpi-sub">Tracked units</div>
+            </div>
+            <div class="kpi-icon" style="background:#d9f5f1;color:#0d9488;">🧰</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h2>Recent Active Alerts</h2>
+              <button class="btn btn-secondary btn-sm" onclick="switchSection('alerts')">View All</button>
+            </div>
+            <div id="overview-alerts-list" class="item-list"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Community Readiness</h2>
+            </div>
+            <div class="readiness-wrap">
+              <svg width="160" height="160" viewBox="0 0 160 160">
+                <circle cx="80" cy="80" r="64" fill="none" stroke="#e6f1fa" stroke-width="14"/>
+                <circle id="readiness-ring" cx="80" cy="80" r="64" fill="none" stroke="#0d9488" stroke-width="14"
+                  stroke-linecap="round" stroke-dasharray="402" stroke-dashoffset="60"
+                  transform="rotate(-90 80 80)" style="transition: stroke-dashoffset 0.8s ease;"/>
+                <text id="readiness-text" x="80" y="88" text-anchor="middle" font-size="30" font-weight="800" fill="#0a2e52">0%</text>
+              </svg>
+              <p style="font-size:0.88rem;color:var(--muted);">Calculated from completed drills, stocked supplies, and active critical alerts.</p>
+            </div>
+            <div style="margin-top:16px;display:flex;flex-direction:column;gap:8px;">
+              <label class="checklist-item"><input type="checkbox" checked /> Emergency kit stocked (72h)</label>
+              <label class="checklist-item"><input type="checkbox" checked /> Evacuation route shared</label>
+              <label class="checklist-item"><input type="checkbox" /> Quarterly radio check complete</label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ALERTS SECTION -->
+      <section id="section-alerts" class="hidden animate-fade-up">
+        <div class="card">
+          <div class="card-header">
+            <h2>All Disaster Alerts</h2>
+            <button class="btn btn-teal btn-sm" onclick="openModal('alert')">+ Broadcast Alert</button>
+          </div>
+          <div id="alerts-list" class="item-list"></div>
+        </div>
+      </section>
+
+      <!-- DRILLS SECTION -->
+      <section id="section-drills" class="hidden animate-fade-up">
+        <div class="card">
+          <div class="card-header">
+            <h2>Emergency Drills Schedule</h2>
+            <button class="btn btn-primary btn-sm" onclick="openModal('drill')">+ Schedule Drill</button>
+          </div>
+          <div id="drills-list" class="item-list"></div>
+        </div>
+      </section>
+
+      <!-- INCIDENTS SECTION -->
+      <section id="section-incidents" class="hidden animate-fade-up">
+        <div class="card">
+          <div class="card-header">
+            <h2>Incident Reports</h2>
+            <button class="btn btn-primary btn-sm" onclick="openModal('incident')">+ Report Incident</button>
+          </div>
+          <div id="incidents-list" class="item-list"></div>
+        </div>
+      </section>
+
+      <!-- RESOURCES SECTION -->
+      <section id="section-resources" class="hidden animate-fade-up">
+        <div class="card">
+          <div class="card-header">
+            <h2>Emergency Resource Inventory</h2>
+            <button class="btn btn-teal btn-sm" onclick="openModal('resource')">+ Add Resource</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Category</th>
+                  <th>Quantity</th>
+                  <th>Location</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="resources-table"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ================= MODAL ================= -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" onclick="closeModalOnBackdrop(event)">
+    <div class="modal-card">
+      <div class="card-header">
+        <h2 id="modal-title">Create Item</h2>
+        <button class="btn btn-secondary btn-sm" onclick="closeModal()">✕</button>
+      </div>
+      <form id="modal-form"></form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
